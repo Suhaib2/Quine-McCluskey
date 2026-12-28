@@ -92,7 +92,6 @@ print(qm.procedure)         # подробные шаги
 
 ```text
 main.py                            графический интерфейс (PyQt5)
-v1.py                              терминал
 version_for_terminal.py            терминал, самостоятельная версия с цветом
 version_for_terminal_with_file.py  терминал, результат в файл
 core/qm/qm.py                      алгоритм Квайна – Мак-Класки
