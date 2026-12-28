@@ -1,0 +1,7 @@
+colorclass==2.2.0
+coverage==5.0.3
+Pygments==2.17.2
+PyQt5==5.15.10
+PyQt5-Qt5==5.15.11
+PyQt5-sip==12.13.0
+terminaltables==3.1.0
